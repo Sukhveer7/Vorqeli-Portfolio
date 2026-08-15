@@ -1,0 +1,39 @@
+/* Official VORQELI identity — white wordmark with a blue-to-purple geometric V. */
+:root { --lime: #7590ff; --brand-blue: #2877ed; --brand-purple: #9a5dff; }
+
+.brand { display: inline-flex; align-items: center; }
+.brand > img { width: 54px; height: 54px; display: block; object-fit: contain; }
+.site-nav a:not(.nav-contact):hover { color: #9b7cff; }
+.nav-contact i { color: #a486ff; }
+.button-light:hover { color: #fff; border-color: #625fff; background: linear-gradient(105deg, var(--brand-blue), var(--brand-purple)); }
+
+.hero-orbit { border-color: rgba(109, 125, 255, .32); box-shadow: 0 0 80px rgba(95, 83, 255, .09); }
+.hero-mark img { position: relative; z-index: 2; width: 88%; height: 88%; object-fit: contain; filter: drop-shadow(0 18px 26px rgba(24, 25, 55, .55)); }
+.mark-ring { border-color: rgba(139, 135, 255, .4); box-shadow: 0 0 100px rgba(82, 102, 255, .16); }
+.mark-radiance { position: absolute; inset: 14%; border-radius: 50%; background: conic-gradient(from 120deg, transparent 0deg, var(--brand-blue) 74deg, var(--brand-purple) 146deg, transparent 220deg); filter: blur(25px); opacity: .42; }
+.hero-mark p { color: #c8cbff; }
+.hero-mark:after { content: ''; position: absolute; inset: 9%; border: 1px solid rgba(255, 255, 255, .12); border-radius: 50%; }
+
+.eyebrow span { background: linear-gradient(135deg, #3381ff, #9c60ff); }
+.auto-content i, .project-number, .process-list span { color: #9c81ff; }
+.project-info li:before { color: #7590ff; }
+.project-link, .text-link { border-bottom-color: #8e6dff; }
+.project-link span, .text-link span { color: #9b7cff; }
+.fitness-orb { background: linear-gradient(145deg, #b5c6ff 0%, #5185f1 46%, #8d5ee8 100%); }
+.service-grid a:hover { background: linear-gradient(135deg, #dce7ff, #d9c8ff); }
+.why-panel:after { border-color: rgba(132, 123, 255, .4); }
+.qualities span:before { color: #9e7aff; }
+.about-symbol { display: grid; place-items: center; line-height: 1; }
+.about-symbol img { width: min(100%, 260px); filter: drop-shadow(0 18px 42px rgba(97, 84, 255, .23)); }
+
+.contact { background: linear-gradient(115deg, #eef2ff 0%, #b5c5ff 46%, #9c79ee 100%); }
+.contact .eyebrow { color: #3e3574; }
+.contact-email span { color: #a789ff; }
+.contact small { color: #463a70; }
+.contact-shape { border-color: rgba(58, 47, 127, .43); box-shadow: 0 0 0 7vw rgba(90, 72, 180, .1), 0 0 0 14vw rgba(90, 72, 180, .07); }
+
+@media (max-width: 800px) { .brand > img { width: 46px; height: 46px; } }
+
+.project-visual { height: auto; }
+.project-preview { display: block; width: 100%; height: auto; max-width: 100%; object-fit: contain; object-position: center; background: #111; }
+.project-visual .visual-label { background: rgba(9, 9, 10, .72); padding: 7px 9px; color: #fff; }
